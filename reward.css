@@ -1,0 +1,436 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(162, 236, 162);
+    font-family: Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: auto;
+}
+
+.nav {
+    background-color: darkgreen;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    height: 50px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    text-decoration: underline lightgreen;
+    color: lightgreen;
+}
+
+.header {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    color: black;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.header h1:hover {
+    color: darkgreen;
+}
+
+.header p {
+    margin: 0;
+    font-size: 20px;
+    animation: color1;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-duration: 1s;
+    animation-direction: alternate;
+}
+
+.main {
+    padding: 20px;
+    min-height: calc(100vh - 200px);
+    overflow-y: auto;
+}
+
+.main h2 {
+    font-size: 30px;
+    width: fit-content;
+    margin: 20px auto;
+    text-align: center;
+    color: black;
+    border-bottom: 2px solid darkgreen;
+    padding-bottom: 5px;
+}
+
+.main p {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main a {
+    color: darkgreen;
+    text-decoration: underline;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 70px;
+    margin: 30px auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.card {
+    border: 2px solid black;
+    border-radius: 5px;
+    min-height: 350px;
+    width: 280px;
+    transition: 0.3s;
+    padding: 15px;
+    background-color: rgb(162, 236, 162);
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    box-shadow: 25px 20px 1px #555;
+    transform: translateY(-15px);
+}
+
+.card h3 {
+    display: flex;
+    justify-content: center;
+    animation-name: color3;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.card p {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 10px 0 !important;
+    font-size: 16px;
+    flex-grow: 1;
+}
+
+.card a {
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    color: darkgreen;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+    color: green;
+}
+
+@keyframes color1 {
+    from { color: black; }
+    to { color: darkgreen; }
+}
+
+@keyframes color3 {
+    from { color: black; }
+    to { color: darkgreen; }
+}
+
+.button {
+    background-color: darkgreen;
+    color: white !important;
+    text-decoration: none !important;
+    padding: 12px 25px;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 20px auto;
+    border: 1px solid black;
+    transition: 0.3s;
+    width: fit-content;
+}
+
+.button:hover {
+    background-color: rgb(0, 80, 0);
+    transform: scale(1.05);
+    text-decoration: none !important;
+    color: lightgreen !important;
+}
+
+.points-box {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 400px;
+    text-align: center;
+    transition: 0.3s;
+    background-color: rgb(162, 236, 162);
+}
+
+.points-box:hover {
+    box-shadow: 25px 20px 1px #555;
+    transform: translateY(-15px);
+}
+
+.points-circle {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    background: white;
+}
+
+.points-number {
+    font-size: 50px;
+    font-weight: bold;
+    color: darkgreen;
+    animation-name: color3;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.points-label {
+    font-size: 18px;
+    color: black;
+}
+
+.points-message {
+    font-size: 18px !important;
+    margin: 10px 0 0 0 !important;
+    color: black;
+}
+
+.reward-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 250px;
+    background-color: rgb(162, 236, 162);
+}
+
+.reward-icon {
+    font-size: 50px;
+    text-align: center;
+    margin: 10px 0;
+    animation-name: color3;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.points-cost {
+    border: 2px solid darkgreen;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 15px auto;
+    width: fit-content;
+    background: white;
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.card-btn {
+    display: inline-block !important;
+    background: darkgreen;
+    color: white !important;
+    text-decoration: none !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 10px auto !important;
+    width: fit-content;
+    border: 1px solid black;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: rgb(0, 80, 0);
+    text-decoration: none !important;
+    color: lightgreen !important;
+    transform: scale(1.05);
+}
+
+.leaderboard {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 600px;
+    background-color: rgb(162, 236, 162);
+}
+
+.leaderboard-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin: 5px 0;
+    border: 1px solid black;
+    border-radius: 5px;
+    background: white;
+    transition: 0.3s;
+}
+
+.leaderboard-item:hover {
+    box-shadow: 10px 10px 1px #555;
+    transform: translateY(-5px);
+}
+
+.leaderboard-rank {
+    width: 40px;
+    height: 40px;
+    border: 2px solid darkgreen;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 15px;
+    background-color: rgb(162, 236, 162);
+    color: black;
+    font-size: 18px;
+}
+
+.leaderboard-info {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.leaderboard-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.leaderboard-points {
+    font-size: 16px;
+    color: darkgreen;
+    font-weight: bold;
+    animation-name: color3;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.form-container {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 600px;
+    background-color: rgb(162, 236, 162);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid darkgreen;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: black;
+}
+
+.submit-btn {
+    background: darkgreen;
+    color: white;
+    border: 2px solid black;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.submit-btn:hover {
+    background: rgb(0, 80, 0);
+    transform: scale(1.02);
+    color: lightgreen;
+}
+
+.footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    background-color: darkgreen;
+    height: 75px;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer p {
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}

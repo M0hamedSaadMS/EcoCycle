@@ -1,0 +1,139 @@
+body{
+    margin:0;
+    background-color: rgb(162, 236, 162);
+    font-family: Arial, sans-serif;
+}
+html,body{
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+.nav{
+    background-color: darkgreen;
+    display: flex;
+    place-items: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    height: 50px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+a:hover{
+    text-decoration: underline lightgreen;
+    color: lightgreen;
+}
+
+.header{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.header h1{
+    color:black;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+.header h1:hover{
+    color: darkgreen;
+}
+.header p{
+    margin: 0;
+    font-size: 20px;
+    animation: color1;
+    animation-timing-function:linear;
+    animation-iteration-count: infinite;
+    animation-duration: 1s;
+    animation-direction: alternate;
+}
+@keyframes color1{
+    from{
+        color: black;
+    }
+    to{
+        color: darkgreen;
+    }
+}
+.footer{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 350px;
+    background-color: darkgreen;
+    height: 75px;
+    justify-content: center;
+    align-items: center;
+}
+.footer p{
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}
+
+.main h2{
+    font-size: 30px;
+    width: fit-content;
+}
+.main p{
+    font-size: 20px;
+}
+.main a{
+    color: darkgreen;
+    text-decoration: underline;
+}
+.cards-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 70px;
+    margin: 30px auto;
+}
+.card{
+    border: 2px solid black;
+    border-radius: 5px;
+    height: 60h;
+    transition: 0.3s;
+    padding: 7px;
+}
+.card h3{
+    display: flex;
+    justify-content: center;
+    animation-name: color3;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    font-size: 25px;
+}
+.card a{
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+}
+.card p {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.card:hover{
+    box-shadow: 25px 20px 1px #555;
+    transform: translateY(-15px);
+}
+@keyframes color3{
+    from{
+        color: black;
+    }
+    to{
+        color: darkgreen;
+    }
+}
